@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM exercise</title>
+  </head>
+  <body>
+
+      <button class="js-heads"
+      onClick=" choice = 'heads' 
+      displayOutcome(choice);
+      ">
+        heads</button>
+
+      <button class="js-tails"
+      onClick="choice = 'tails'
+      displayOutcome(choice);
+      ">
+        tails</button>
+
+      <p class="js-outcome"></p>
+
+      <input class="js-name-input"
+      onkeydown="
+        useEnter(event);
+      ">
+      <button onClick="let name=document.querySelector('.js-name-input').value;
+      displayName(name);"
+      >Submit</button>
+      
+  
+    <script>
+      let choice;
+      function displayOutcome(choice){
+        document.querySelector('.js-outcome').innerHTML = `you choose: ${choice}`;
+      }
+      function displayName(name){
+        document.querySelector('.js-outcome').innerHTML = `your name is ${name}`;
+      }
+        function useEnter(event){
+          if(event.key === 'Enter'){
+            const name= document.querySelector('.js-name-input').value;
+          displayName(name);}
+      } 
+    </script>
+  </body>
+</html>  

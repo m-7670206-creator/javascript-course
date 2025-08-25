@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>5a</title>
+  </head>
+  <body>
+   <button onClick="cost=cost+5 ">
+  coffee</button>
+
+    <button onClick="cost=cost+3">
+      bagel</button>
+
+    <button onClick="cost=cost+9">
+      soup</button>
+
+    <button 
+     onClick="
+     tax=cost * taxRate;
+     console.log(cost)  
+    console.log('Tax(10%):' +tax)
+    totalCost=cost+tax;
+    console.log('Total cost:' +totalCost);
+     ">
+      display cost</button>
+
+   <script>
+    let name='Sow Fang Jie';
+    let cost=0;
+    let tax=0;
+    let totalCost=0;
+    const taxRate=0.1;
+    console.log('My name is:' +name);
+    </script>
+  </body>
+</html>

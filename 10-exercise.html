@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>09 exercise</title>
+    <style>
+      .add-to-cart{
+        background-color:rgb(255,216,20);
+        border-radius:40px;
+        border-color:transparent;
+        padding-left:35px;
+        padding-right:35px;
+        padding-top:3px;
+        padding-bottom:3px;
+        cursor:pointer;
+
+      }
+
+      .request-now{
+        background-color:black;
+        color:white;
+        padding-top:7px;
+        padding-bottom:7px;
+        padding-left:16px;
+        padding-right:16px;
+        border-radius:5px;
+        font-size:11px;
+        font-weight:bold;
+        cursor:pointer;
+
+      }
+
+      .schedule-for-later{
+        background-color:rgb(230,230,230);
+        border-color:transparent;
+        font-weight:bolder;
+        font-size:12px;
+        padding-left:16px;
+        padding-right:16px;
+        padding-top:7px;
+        padding-bottom:7px;
+        border-radius:6px;
+        cursor:pointer;
+      }
+
+      .gaming-button{
+        background-color:rgb(200,200,200);
+        cursor:pointer;
+        border:transparent;
+        border-radius:4px;
+        padding-top:7px;
+        padding-bottom:7px;
+        padding-left:12px;
+        padding-right:12px;
+
+      }
+
+      .is-toggled{
+        background-color:red;
+      }
+        
+      
+    </style>
+    </head>
+  <body>
+    <button class="add-to-cart">
+      Add to Cart
+    </button>
+
+    <button class="request-now">
+      Request now
+    </button>
+
+    <button class="schedule-for-later">
+      Schedule for later
+    </button>
+
+    <button class="js-button" >
+       Test
+    </button>
+
+    <button  id="btn"class="gaming-button js-button-gaming"
+    onClick="
+      const button = document.querySelector('.js-button-gaming');
+      if(!button.classList.contains('is-toggled')){
+        button.classList.add('is-toggled');
+      }else{
+        button.classList.remove('is-toggled');
+      }
+      ">Gaming
+    </button>
+
+    <p>
+      
+    </p>
+    
+    <script>
+      
+           
+    </script>
+  </body>
+</html>  
